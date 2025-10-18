@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 5px;
+
+    section {
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        flex-grow: 1;
+        transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+    }
+
+    section:nth-child(1) {
+        background-image: url(./Ironman.jfif);
+    }
+    section:nth-child(2) {
+        background-image: url(./Goku.jpg);
+    }
+    section:nth-child(3) {
+        background-image: url(./deadpool.jpg);
+    }
+    section:nth-child(4){
+        background-image: url(./zoro.jpg);
+    }
+    section:nth-child(5){
+        background-image: url(./hulk.jpg);
+    }
+
+    section:hover{
+        flex-grow: 2;
+        
+    }
+
+}
